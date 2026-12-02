@@ -41,7 +41,7 @@ La función devuelve:
 
 Se incluyen dos implementaciones basadas en construcciones algebraicas de conjuntos de diferencias.
 
-#### B.1. Teorema 3.2: residuos cuadráticos
+#### B.1. Residuos cuadráticos
 
 Se considera un cuerpo finito de orden `q`, donde `q = 4m - 1` y `m > 1`.
 
@@ -53,7 +53,7 @@ Se construye el conjunto de residuos cuadráticos no nulos, formado por los cuad
 
 Cuando se confirma esta propiedad, se generan los bloques del diseño mediante las traslaciones aditivas del conjunto por todos los elementos del cuerpo finito.
 
-#### B.2. Teorema 3.3: residuos bicuadráticos
+#### B.2. Residuos bicuadráticos
 
 Se implementa una construcción basada en las cuartas potencias no nulas de un cuerpo finito de orden `q = 4m² + 1`, donde `m` es un entero impar mayor que 1.
 
@@ -79,8 +79,8 @@ Este carácter permite distinguir entre los elementos nulos, los residuos cuadr�
 
 Según la congruencia de `q (mód 4)`, se aplica una de las siguientes construcciones:
 
-- **Paley Tipo I:** cuando q es congruente con 3 módulo 4. Se obtiene una matriz de Hadamard de orden `q + 1`.
-- **Paley Tipo II:** cuando q es congruente con 1 módulo 4. Se obtiene una matriz de Hadamard de orden `2(q + 1)`.
+- **Paley Tipo I:** cuando `q ≡ 3 (mód 4)`. Se obtiene una matriz de Hadamard de orden `q + 1`.
+- **Paley Tipo II:** cuando `q ≡ 1 (mód 4)`. Se obtiene una matriz de Hadamard de orden `2(q + 1)`.
 
 Una vez construida la matriz, se normaliza para conseguir que su primera fila y su primera columna estén formadas por elementos positivos.
 
@@ -130,7 +130,7 @@ El programa solicita:
 
 A continuación, muestra las diferencias calculadas, sus frecuencias y el resultado de la verificación.
 
-### B.1. Teorema 3.2
+### B.1. Residuos cuadráticos
 
 Ejecutar:
 
@@ -140,7 +140,7 @@ Se solicita un entero `r > 1`, que determina el orden del cuerpo mediante `q = 4
 
 El programa comprueba si `q` es potencia de primo, construye los residuos cuadráticos no nulos y verifica la propiedad de conjunto de diferencias.
 
-### B.2. Teorema 3.3
+### B.2. Residuos bicuadráticos
 
 Ejecutar:
 
