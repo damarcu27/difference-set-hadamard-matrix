@@ -1,4 +1,4 @@
-# Construcciones de conjuntos de diferencias y matrices de Hadamard
+# Conjuntos de diferencias y matrices de Hadamard para la construcción de diseños combinatorios
 
 ![Tipo](https://img.shields.io/badge/tipo-software-blue)
 ![Tecnologías](https://img.shields.io/badge/Python-NumPy%20%7C%20Galois%20%7C%20SymPy-orange)
