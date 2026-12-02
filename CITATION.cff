@@ -1,0 +1,50 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Construcciones de conjuntos de diferencias y matrices de
+  Hadamard
+message: >-
+  Si utilizas este código en tu investigación, puedes citar
+  este repositorio.
+type: software
+authors:
+  - given-names: Daniel
+    family-names: Martín-Cudero
+    email: daniel.mcudero@urjc.es
+    name-particle: Daniel
+    affiliation: >-
+      Departamento de Economía Financiera y Contabilidad,
+      Área de Didáctica de la Matemática, Universidad Rey
+      Juan Carlos, Madrid, España.
+    orcid: 'https://orcid.org/0009-0007-5946-6744'
+abstract: >-
+  Este repositorio contiene implementaciones en Python de
+  construcciones computacionales y procedimientos de
+  verificación relacionados con conjuntos de diferencias y
+  matrices de Hadamard. Incluye algoritmos para verificar
+  conjuntos de diferencias en grupos cíclicos finitos,
+  construcciones basadas en residuos cuadráticos y
+  bicuadráticos no nulos en cuerpos finitos, y las
+  construcciones de Paley de Tipo I y Tipo II de matrices de
+  Hadamard. Las implementaciones también permiten generar
+  los diseños de bloques incompletos y equilibrados (BIBD)
+  asociados cuando se satisfacen las condiciones necesarias.
+  El proyecto utiliza operaciones en cuerpos finitos y
+  métodos computacionales para explorar y verificar
+  propiedades algebraicas y combinatorias relacionadas con
+  la teoría de diseños.
+keywords:
+  - Conjuntos de diferencias
+  - Matrices de Hadamard
+  - Cuerpos finitos
+  - Diseños combinatorios
+  - Diseños de bloques incompletos equilibrados
+  - BIBD
+  - Construcciones de Paley
+  - Residuos cuadráticos
+  - Python
+license: GPL-3.0
+version: 1.0.0
+date-released: '2026-12-01'
