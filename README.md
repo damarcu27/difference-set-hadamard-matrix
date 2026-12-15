@@ -1,4 +1,4 @@
-# Constructions of Difference Sets and Hadamard Matrices
+# Difference sets and Hadamard matrices for the construction of combinatorial designs
 
 ![Type](https://img.shields.io/badge/type-software-blue)
 ![Technologies](https://img.shields.io/badge/Python-NumPy%20%7C%20Galois%20%7C%20SymPy-orange)
