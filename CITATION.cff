@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+title: >-
+  Constructions of Difference Sets and Hadamard
+  Matrices
+message: >-
+  If you use this code in your research, please cite
+  this repository.
+type: software
+authors:
+  - given-names: Daniel
+    family-names: Martín-Cudero
+    email: daniel.mcudero@urjc.es
+    name-particle: Daniel
+    affiliation: >-
+      Department of Financial Economics and Accounting,
+      Area of Mathematics Education, Rey Juan Carlos
+      University, Madrid, Spain.
+    orcid: 'https://orcid.org/0009-0007-5946-6744'
+abstract: >-
+  This repository contains Python implementations of
+  computational constructions and verification procedures
+  related to difference sets and Hadamard matrices. It
+  includes algorithms for verifying difference sets in
+  finite cyclic groups, constructions based on nonzero
+  quadratic and biquadratic residues in finite fields, and
+  Paley Type I and Type II constructions of Hadamard
+  matrices. The implementations also allow the generation
+  of the associated balanced incomplete block designs
+  (BIBDs) whenever the necessary conditions are satisfied.
+  The project uses finite field operations and
+  computational methods to explore and verify algebraic
+  and combinatorial properties related to design theory.
+keywords:
+  - Difference sets
+  - Hadamard matrices
+  - Finite fields
+  - Combinatorial designs
+  - Balanced incomplete block designs
+  - BIBD
+  - Paley constructions
+  - Quadratic residues
+  - Python
+license: GPL-3.0
+version: 1.0.0
+date-released: '2026-12-15'
